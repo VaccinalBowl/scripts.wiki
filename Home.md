@@ -1,4 +1,3 @@
-Backup.rb
 # Backup.rb
 This scripts main purpose is to make it easier to securely use
 cloud storage such as Dropbox, Box, sync.com and google drive
